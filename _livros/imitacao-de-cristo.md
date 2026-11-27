@@ -37,7 +37,7 @@ chapter_count: 114
 section_count: 122
 reading_start: "apresentacao"
 formats:
- - id: "epub"
+  - id: "epub"
     label: "EPUB"
     extension: "epub"
     mime: "application/epub+zip"
