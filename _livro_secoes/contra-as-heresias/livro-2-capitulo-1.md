@@ -1,0 +1,37 @@
+---
+title: "Livro II · Capítulo I — HÁ UM SÓ DEUS, E É IMPOSSÍVEL QUE SEJA DE OUTRO MODO | Contra as heresias"
+description: "Leia online Livro II · Capítulo I de Contra as heresias, de Santo Irineu de Lião: HÁ UM SÓ DEUS, E É IMPOSSÍVEL QUE SEJA DE OUTRO MODO. Biblioteca Oratio."
+book_slug: "contra-as-heresias"
+book_title: "Contra as heresias"
+book_author: "Santo Irineu de Lião"
+heading: "Livro II · Capítulo I"
+subtitle: "HÁ UM SÓ DEUS, E É IMPOSSÍVEL QUE SEJA DE OUTRO MODO"
+section_type: "chapter"
+section_group: "chapters"
+order: 37
+chapter_number: 32
+book_number: 2
+book_label: "Livro II"
+local_chapter_number: 1
+nav_label: "Livro II · Capítulo I"
+previous_slug: "livro-2-prefacio"
+previous_label: "Livro II · Prefácio"
+next_slug: "livro-2-capitulo-2"
+next_label: "Livro II · Capítulo II"
+reading_position: 37
+reading_total: 180
+image: "https://oratioapp.com.br/assets/images/library/books/contra-as-heresias.jpg"
+image_alt: "Capa de Contra as heresias, de Santo Irineu de Lião"
+search_type: "Biblioteca · Capítulo"
+---
+<section class="chapter">
+
+
+
+<p class="numbered"><span class="section-number">1.</span> Convém, pois, que eu comece pelo primeiro e mais importante ponto, isto é, por Deus Criador, que fez o céu, a terra e todas as coisas neles contidas, ao qual esses homens chamam blasfemamente fruto de um defeito, e demonstre que nada existe acima dele nem depois dele; que ele não foi influenciado por ninguém, mas criou todas as coisas por sua livre vontade, pois é o único Deus, o único Senhor, o único Criador, o único Pai, aquele que sozinho contém todas as coisas e ordena que todas elas venham à existência.</p>
+<p class="numbered"><span class="section-number">2.</span> Como poderia haver qualquer outro Pleroma, Princípio, Potência ou Deus acima dele, se é necessário que Deus, Pleroma de todas essas coisas, contenha tudo em sua imensidão e não seja contido por ninguém? Se, contudo, existe algo além dele, então ele não é o Pleroma de tudo nem contém todas as coisas, pois aquilo que declaram existir além dele faltará ao Pleroma ou, [em outras palavras,] àquele Deus que está acima de tudo. O que carece de alguma coisa e é de qualquer modo incompleto não é o Pleroma de todas as coisas. Nesse caso, ele teria princípio, meio e fim em relação aos seres que existem além dele; e, se possui um fim em relação às coisas que estão abaixo, possui também um princípio em relação às que estão acima. Do mesmo modo, é absolutamente necessário que experimente a mesma condição em todos os demais pontos, sendo contido, delimitado e encerrado pelos seres que estão fora dele, porque aquilo que constitui o limite inferior necessariamente circunscreve e envolve aquele que encontra nele seu fim. Assim, segundo eles, o Pai de todos, isto é, aquele a quem chamam Proön e Proarche, juntamente com o Pleroma deles, bem como o deus bom de Marcião, encontra-se estabelecido e encerrado em algum outro ser, cercado exteriormente por outro Ser poderoso, que deve necessariamente ser maior, porque aquilo que contém é maior do que aquilo que é contido. Ora, o que é maior é também mais forte e, em grau superior, senhor; e aquilo que é maior, mais forte e, em grau superior, senhor deve ser Deus.</p>
+<p class="numbered"><span class="section-number">3.</span> Segundo eles, existe ainda outra realidade que declaram estar fora do Pleroma, para a qual, sustentam, desceu aquela potência superior que se extraviou. É, portanto, necessário, sob todos os aspectos, que o Pleroma contenha aquilo que está além e, ao mesmo tempo, seja contido, pois, de outro modo, tal realidade não estará além do Pleroma; com efeito, se existe algo além do Pleroma, haverá um Pleroma no interior dessa mesma realidade que eles afirmam estar fora do Pleroma, e o Pleroma será contido por aquilo que existe além, entendendo-se com o Pleroma também o primeiro Deus. Ou então o Pleroma e aquilo que está além dele devem estar separados um do outro por uma distância infinita. Se sustentarem esta última hipótese, haverá uma terceira espécie de existência que, por sua imensidão, separa o Pleroma daquilo que está além dele. Essa terceira existência, portanto, limitará e conterá as outras duas e será maior do que o Pleroma e do que aquilo que existe além, pois encerra ambos em seu seio. Desse modo, poder-se-ia continuar indefinidamente a falar das coisas contidas e das que as contêm. Se essa terceira existência possui seu princípio no alto e seu fim embaixo, é absolutamente necessário que também seja limitada pelos lados, principiando ou terminando em certos outros pontos, [nos quais começam novas existências.] Estas e ainda outras, acima e abaixo delas, terão por sua vez princípios em outros pontos, e assim até o infinito; de modo que o pensamento deles jamais repousaria no único Deus, mas, por buscar mais do que existe, vagaria para aquilo que não possui existência e se afastaria do verdadeiro Deus.</p>
+<p class="numbered"><span class="section-number">4.</span> Essas considerações aplicam-se igualmente aos seguidores de Marcião, pois seus dois deuses também serão contidos e circunscritos pelo imenso intervalo que os separa. Nesse caso, porém, será necessário supor uma multidão de deuses separados uns dos outros, por todos os lados, por uma distância imensa, cada qual começando no outro e terminando no outro. Assim, pelo próprio raciocínio no qual se apoiam para ensinar que existe certo Pleroma ou Deus acima do Criador do céu e da terra, quem quiser servir-se dele poderá sustentar que há outro Pleroma acima do Pleroma, outro ainda acima deste e, acima de Bythus, outro oceano de Divindade, repetindo-se de igual modo as mesmas sucessões pelos lados. Sua doutrina, estendendo-se assim pela imensidão, exigirá sempre que se concebam outros Pleromas e outros Bythi, sem jamais se deter, mas continuando sempre a buscar outros além dos já mencionados. Além disso, será incerto se aqueles que concebemos estão abaixo ou se são, na realidade, as próprias coisas superiores; e, do mesmo modo, será duvidoso, a respeito das coisas que eles afirmam estar acima, se estão realmente acima ou abaixo. Nossas opiniões, por conseguinte, não terão conclusão fixa nem certeza alguma, mas serão obrigadas a vagar em busca de mundos sem limites e deuses inumeráveis.</p>
+<p class="numbered"><span class="section-number">5.</span> Sendo assim, cada divindade se contentará com suas próprias possessões e não será movida por curiosidade alguma a respeito dos assuntos das outras; caso contrário, seria injusta e rapace e deixaria de ser o que Deus é. Cada criação glorificará também seu próprio criador e se contentará com ele, sem conhecer nenhum outro; de outro modo, seria com toda justiça considerada apóstata por todos os demais e receberia o castigo que abundantemente merece. É necessário, portanto, ou que exista um único Ser que contenha todas as coisas e tenha formado, em seu próprio domínio e segundo sua vontade, tudo quanto foi criado; ou que haja numerosos criadores e deuses ilimitados, que por todos os lados comecem e terminem uns nos outros. Neste último caso, será necessário admitir que todos os demais são exteriormente contidos por algum ser maior, que cada um está encerrado em seu próprio domínio e nele permanece. Nenhum deles, por conseguinte, é Deus, pois a cada um faltará [muito], visto possuir apenas uma parcela diminuta em comparação com todos os outros. O nome do Onipotente será assim abolido, e semelhante opinião cairá necessariamente na impiedade.</p>
+
+</section>
