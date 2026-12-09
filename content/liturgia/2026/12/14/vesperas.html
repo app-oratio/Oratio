@@ -13,7 +13,35 @@ Como era no princípio, agora e sempre. Amém. Aleluia.</p>
 
 
 
-id-nao-encontrado-comum
+<p>Claro espelho de virtude,<br>
+homem santo, bom pastor,<br>
+ouve o hino que, em ti, louva<br>
+os prodígios do Senhor,</p>
+
+<p>que, Pontífice perpétuo,<br>
+os mortais a Deus uniu,<br>
+e, por nova Aliança,<br>
+nova paz nos garantiu.</p>
+
+<p>Previdente, ele te fez<br>
+do seu dom o servidor,<br>
+para dar ao Pai a glória<br>
+e a seu povo vida e amor.</p>
+
+<p>Atingindo alto cume<br>
+por palavras e por vida,<br>
+doutor foste e sacerdote,<br>
+hóstia a Deus oferecida.</p>
+
+<p>Não te esqueças, pede a Deus,<br>
+tu que ao céu foste elevado:<br>
+que as ovelhas busquem todas<br>
+do Pastor o verde prado.</p>
+
+<p>Glória à Trina Divindade,<br>
+que, num servo tão fiel,<br>
+recompensa os ministérios<br>
+com o júbilo do céu.</p>
 
 
 
@@ -143,9 +171,9 @@ Como era no princípio, agora e sempre. Amém.</p>
 <p class="liturgy-antiphon"><span style="color:var(--liturgical-red)">Ant.</span> No seu Filho, o Pai nos escolheu<br>para sermos seus filhos adotivos.</p>
 
 
+<h2 style="color:var(--liturgical-red)"><br>Leitura breve 1Pd 5,1-4</h2>
 
-id-nao-encontrado-comum
-
+<p>Exorto aos presbíteros que estão entre vós, eu, presbítero como eles, testemunha dos sofrimentos de Cristo e participante da glória que será revelada: Sede pastores do rebanho de Deus, confiado a vós; cuidai dele, não por coação, mas de coração generoso; não por torpe ganância, mas livremente; não como dominadores daqueles que vos foram confiados, mas antes, como modelos do rebanho. Assim, quando aparecer o pastor supremo, recebereis a coroa permanente da glória.</p>
 
 
 
@@ -154,7 +182,10 @@ id-nao-encontrado-comum
 
 
 
-id-nao-encontrado-comum
+<p><span style="color:var(--liturgical-red)">℟.</span> Eis o amigo dos irmãos,<br>
+<span style="color:var(--liturgical-red)">*</span> Que intercede pelo povo. <span style="color:var(--liturgical-red)">℟.</span> Eis o amigo.<br>
+<span style="color:var(--liturgical-red)">℣.</span> Dedicou a sua vida em favor de seus irmãos.<br>
+<span style="color:var(--liturgical-red)">*</span> Que intercede. Glória ao Pai. <span style="color:var(--liturgical-red)">℟.</span> Eis o amigo.</p>
 
 
 
@@ -164,7 +195,20 @@ id-nao-encontrado-comum
 
 
 
-id-nao-encontrado-comum
+<!-- Primeiro conjunto de opções -->
+<h3>
+  <span id="op1a" style="color: var(--text-main); cursor: pointer;">Opção 1</span> | 
+  <span id="op2a" style="color: var(--liturgical-red); text-decoration: underline; cursor: pointer;">Opção 2</span>
+</h3>
+
+<!-- Divs do primeiro conjunto -->
+<div id="div1a">
+  <p class="liturgy-antiphon"><span style="color:var(--liturgical-red)">Ant.</span> Eis o servo fiel e prudente,<br>a quem Deus confiou sua família,<br>para dar-lhe o pão a seu tempo.</p>
+</div>
+
+<div id="div2a" style="display: none;">
+  <p class="liturgy-antiphon"><span style="color:var(--liturgical-red)">Ant.</span> Eu te dou graças, ó Cristo, Bom Pastor,<br>que me guiaste à glória do teu Reino!<br>O rebanho que a mim confiaste<br>esteja aqui onde estou na tua glória!</p>
+</div>
 
 
 
@@ -268,7 +312,76 @@ et in saécula saeculórum. Amen.</p>
 
 
 
-id-nao-encontrado-comum
+<!-- Segundo conjunto de opções -->
+<h3>
+  <span id="op1b" style="color: var(--text-main); cursor: pointer;">Opção 1</span> | 
+  <span id="op2b" style="color: var(--liturgical-red); text-decoration: underline; cursor: pointer;">Opção 2</span>
+</h3>
+
+<!-- Divs do segundo conjunto -->
+<div id="div1b">
+  <p class="liturgy-antiphon"><span style="color:var(--liturgical-red)">Ant.</span> Eis o servo fiel e prudente,<br>a quem Deus confiou sua família,<br>para dar-lhe o pão a seu tempo.</p>
+</div>
+
+<div id="div2b" style="display: none;">
+  <p class="liturgy-antiphon"><span style="color:var(--liturgical-red)">Ant.</span> Eu te dou graças, ó Cristo, Bom Pastor,<br>que me guiaste à glória do teu Reino!<br>O rebanho que a mim confiaste<br>esteja aqui onde estou na tua glória!</p>
+</div>
+
+<script>
+  // Opções
+  const op1a = document.getElementById('op1a');
+  const op2a = document.getElementById('op2a');
+  const op1b = document.getElementById('op1b');
+  const op2b = document.getElementById('op2b');
+
+  // Divs
+  const div1a = document.getElementById('div1a');
+  const div2a = document.getElementById('div2a');
+  const div1b = document.getElementById('div1b');
+  const div2b = document.getElementById('div2b');
+
+  function mostrarOpcao(opcao) {
+    if (opcao === 1) {
+      // Mostra divs da opção 1
+      div1a.style.display = 'block';
+      div2a.style.display = 'none';
+      div1b.style.display = 'block';
+      div2b.style.display = 'none';
+
+      // Atualiza estilos
+      [op1a, op1b].forEach(el => {
+        el.style.color = 'black';
+        el.style.textDecoration = 'none';
+      });
+      [op2a, op2b].forEach(el => {
+        el.style.color = 'red';
+        el.style.textDecoration = 'underline';
+      });
+    } else {
+      // Mostra divs da opção 2
+      div1a.style.display = 'none';
+      div2a.style.display = 'block';
+      div1b.style.display = 'none';
+      div2b.style.display = 'block';
+
+      // Atualiza estilos
+      [op2a, op2b].forEach(el => {
+        el.style.color = 'black';
+        el.style.textDecoration = 'none';
+      });
+      [op1a, op1b].forEach(el => {
+        el.style.color = 'red';
+        el.style.textDecoration = 'underline';
+      });
+    }
+  }
+
+  // Eventos
+  op1a.addEventListener('click', () => mostrarOpcao(1));
+  op2a.addEventListener('click', () => mostrarOpcao(2));
+  op1b.addEventListener('click', () => mostrarOpcao(1));
+  op2b.addEventListener('click', () => mostrarOpcao(2));
+</script>
 
 
 
@@ -276,11 +389,36 @@ id-nao-encontrado-comum
 
 <h2 style="color:var(--liturgical-red)"><br>Preces</h2>
 
+<p>Rendamos a devida glória a Cristo, constituído Pontífice em favor dos homens nas suas relações com Deus; e lhe peçamos humildemente:</p>
 
+<p><b><span style="color:var(--liturgical-red)">℟.</span> Senhor, salvai o vosso povo!</b></p>
 
-id-nao-encontrado-comum
+<p>
+Fizestes resplandecer admiravelmente a vossa Igreja por meio de santos e insignes Pastores;<br>
+– que os cristãos se alegrem sempre com o mesmo esplendor. <span style="color:var(--liturgical-red)">℟.</span>
+</p>
 
+<p>
+Quando os santos Pastores vos suplicavam, a exemplo de Moisés, perdoastes os pecados do povo;<br>
+– por intercessão deles, santificai a vossa Igreja mediante uma contínua purificação. <span style="color:var(--liturgical-red)">℟.</span>
+</p>
 
+<p>
+Tendo-os escolhido entre seus irmãos, consagrastes vossos santos, enviando sobre eles o vosso Espírito;<br>
+– que o mesmo Espírito Santo inspire aqueles que governam vosso povo. <span style="color:var(--liturgical-red)">℟.</span>
+</p>
+
+<p>
+Sois vós a herança dos santos Pastores;<br>
+– concedei que nenhum daqueles que foram resgatados pelo vosso sangue fique longe de vós. <span style="color:var(--liturgical-red)">℟.</span>
+</p>
+
+<p style="color:var(--liturgical-red)">(intenções livres)</p>
+
+<p>
+Por meio dos Pastores da Igreja, dais a vida eterna a vossas ovelhas, e não permitis que ninguém as arrebate de vossas mãos;<br>
+– salvai os que adormeceram em vós, pelos quais destes a vida. <span style="color:var(--liturgical-red)">℟.</span>
+</p>
 
 <p>Pai Nosso...</p>
 
