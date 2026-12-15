@@ -27,8 +27,8 @@ tags:
   - "tradição apostólica"
   - "recapitulação"
   - "Igreja antiga"
-cover: "https://oratioapp.com.br/assets/images/library/books/contra-as-heresias.jpg"
-image: "https://oratioapp.com.br/assets/images/library/books/contra-as-heresias.jpg"
+cover: "https://img.oratioapp.com.br/livros/capas/irineu-de-liao/contra-as-heresias.jpg"
+image: "https://img.oratioapp.com.br/livros/capas/irineu-de-liao/contra-as-heresias.jpg"
 image_alt: "Capa de Contra as heresias, de Santo Irineu de Lião"
 featured: true
 book_count: 5
