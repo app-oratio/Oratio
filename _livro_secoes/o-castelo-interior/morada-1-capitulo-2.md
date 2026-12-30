@@ -1,0 +1,112 @@
+---
+title: "Primeiras Moradas · Capítulo II | O Castelo Interior"
+description: "Leia Primeiras Moradas · Capítulo II de O Castelo Interior, de Santa Teresa d’Ávila. Trata de quão feia coisa é a alma que está em pecado mortal e como…"
+book_slug: "o-castelo-interior"
+book_title: "O Castelo Interior"
+book_author: "Santa Teresa d’Ávila"
+heading: "Primeiras Moradas · Capítulo II"
+subtitle: "Trata de quão feia coisa é a alma que está em pecado mortal e como quis Deus explicar algo disto a uma pessoa. Trata também alguma coisa sobre o próprio conhecimento. Diz como devem ser entendidas estas moradas."
+section_type: "chapter"
+section_group: "chapters"
+order: 10
+chapter_number: 2
+book_number: 1
+book_label: "Primeiras Moradas"
+local_chapter_number: 2
+nav_label: "Primeiras Moradas · Capítulo II"
+previous_slug: "morada-1-capitulo-1"
+previous_label: "Primeiras Moradas · Capítulo I"
+next_slug: "morada-2-capitulo-1"
+next_label: "Segundas Moradas · Capítulo único"
+reading_position: 10
+reading_total: 39
+image: "https://img.oratioapp.com.br/livros/capas/teresa-d-avila/o-castelo-interior.png"
+image_alt: "Capa de O Castelo Interior, de Santa Teresa d’Ávila"
+search_type: "Biblioteca · Capítulo"
+---
+<section class="chapter">
+<span id="id_Toc150364432"/>
+<span id="id_Toc150364433"/>
+<p class="numbered" id="id_Toc150364434"><span class="section-number">01</span></p>
+<p>Antes de passar adiante, quero lhes dizer que considerem o que será ver este castelo tão resplandecente e formoso, esta pérola oriental, esta árvore de vida que está plantada nas mesmas águas vivas da Vida, que é Deus, quando cai em pecado mortal.</p>
+<p>Não há trevas mais tenebrosas, nem coisa tão escura e negra que não seja muito mais. Basta saber que estando até mesmo o Sol, que lhe dava tanto resplendor e formosura no centro da sua alma, todavia seria como se ali não estivesse, para participar d'Ele, apesar de ser tão capaz de desfrutar de Sua Majestade, como o cristal o é para nele resplandecer o sol.</p>
+<p>Nenhuma coisa lhe beneficia e daqui vem que todas as boas obras que fizer, estando assim em pecado mortal, são de nenhum fruto para alcançar a glória, porque, não procedendo do princípio que é Deus, do qual vem que a nossa virtude é virtude e nos afastando d'Ele, não pode a obra ser agradável aos Seus olhos, porque, enfim, o intento de quem comete um pecado mortal, não é contentar a Deus, senão dar prazer ao demônio, o qual, não passando de trevas, torna a pobre alma tão tenebrosa quanto ele.</p>
+<p class="numbered" id="id_Toc150364435"><span class="section-number">02</span></p>
+<p>Eu sei de uma pessoa a quem Nosso Senhor quis mostrar como ficava uma alma quando pecava mortalmente. Diz aquela pessoa que lhe parece que, se entendessem, não seria possível que alguém pecasse, ainda que fizesse os maiores esforços que se possam pensar para fugir das oportunidades. E assim, deu-lhe um grande desejo de que todos entendessem.</p>
+<p>Assim, queiram vocês, filhas, rogarem a Deus pelos que estão neste estado, feitos uma escuridão e tais são suas obras, porque, assim como de uma fonte muito clara, claros são os riachinhos que dela manam, assim é uma alma que está em graça, pois disto vem serem suas obras tão agradáveis aos olhos de Deus e das pessoas, porque procedem desta fonte de vida, onde a alma está como uma árvore plantada. Nem ela teria frescura e fruto, se não lhe viesse dali. É isto que a sustenta e faz com que não seque e que dê bom fruto.</p>
+<p>Assim, a alma que, por sua culpa, se aparta desta fonte e se transplanta para outra de uma negríssima água e de muito mau odor, tudo o que dela sai é a mesma desventura e sujeira.</p>
+<p class="numbered" id="id_Toc150364436"><span class="section-number">03</span></p>
+<p>É preciso observar aqui que a fonte e o sol resplandecente que está no centro da alma não perdem seu resplendor e formosura, que estão sempre dentro dela e não há coisa que lhe possa tirar a sua formosura. Mas, se sobre um cristal que está ao sol, se pusesse um pano muito negro, claro está que embora o sol dê a ele a sua claridade, não fará efeito algum no cristal.</p>
+<p class="numbered" id="id_Toc150364437"><span class="section-number">04</span></p>
+<p>Ó almas remidas pelo Sangue de Jesus Cristo! Entendem e tenham dó de vocês mesmas! Como é possível que, entendendo isto, não procurem tirar este véu de sobre este cristal? Olhem que, se a vida se lhes acaba, jamais tornarão a desfrutar desta luz.</p>
+<p>Ó Jesus! O que é ver uma alma afas<span>tada dela! Como ficam os pobres aposentos do castelo! </span>Como perturbados andam os sentidos, como ficam as pessoas que vivem neles! E as forças, que são os alcaides, mordomos e mestres-salas, com que cegueira, com que mau governo! Enfim, como onde está plantada a árvore, que é o demônio, pode surgir algum fruto?</p>
+<p class="numbered" id="id_Toc150364438"><span class="section-number">05</span></p>
+<p>Ouvi uma vez um homem espiritual dizer que não se espantava com o que fazia quem está em pecado mortal, mas sim com o que não fazia. Deus, por Sua misericórdia, nos livre de tão grande mal, que não há coisa, enquanto vivemos, que mereça este nome de mal, senão esta, pois acarreta males eternos.</p>
+<p>É disto, filhas, que devemos ter medo e o que temos de pedir a Deus em nossas orações, porque, <i>se o Senhor não guarda a cidade, em vão trabalharemos</i><span><sup><a aria-label="Nota 8" class="noteref" href="#note-8" id="ref-8">[8]</a></sup></span>, pois somos a própria vaidade.</p>
+<p>Dizia aquela pessoa que tinha aproveitado duas coisas da misericórdia que Deus lhe havia concedido. Uma era um temor grandíssimo de ofendê-lo e assim, sempre andava Lhe suplicando que não a deixasse cair, vendo tão terríveis danos. A segunda era um espelho para a humildade, vendo que, qualquer coisa boa que façamos, não tem seu princípio em nós mesmos, mas naquela fonte onde está plantada esta árvore das nossas almas e neste Sol que dá calor às nossas obras.</p>
+<p>Disse que isto se lhe representou tão claro que, ao fazer alguma coisa boa ou vendo-a ser feita, recorria ao seu princípio e entendia como, sem esta ajuda, não podíamos nada e disto lhe vinha ir logo louvar a Deus e, habitualmente, não se lembrava de si mesma em qualquer coisa boa que fizesse.</p>
+<p class="numbered" id="id_Toc150364439"><span class="section-number">06</span></p>
+<p>Não seria tempo perdido, irmãs, o que gastassem lendo isto, nem eu a escrevê-lo, se ficássemos com estas duas coisas, que os estudados e entendidos muito bem sabem. Mas a nossa ignorância feminina precisa de tudo e assim, porventura, quer o Senhor que nos venham à lembrança semelhantes comparações. Praza a Sua Majestade dar-nos a graça para isso.</p>
+<p class="numbered" id="id_Toc150364440"><span class="section-number">07</span></p>
+<p>São tão obscuras de entender estas coisas interiores que, a quem tão pouco sabe como eu, forçoso é dizer muitas coisas supérfluas e até desatinadas, para que haja alguma em que acerte. É necessário terem paciência quando lerem isto, pois eu a tenho para escrever o que não sei e certo é algumas vezes tomar o papel, como uma pessoa tonta, sem saber o que dizer e nem mesmo começar.</p>
+<p>Bem entendo que é coisa importante para vocês lhes declarar algumas coisas interiores, como puder, porque sempre ouvimos quão boa é a oração e temos na Constituição<span><sup><a aria-label="Nota 9" class="noteref" href="#note-9" id="ref-9">[9]</a></sup></span> tê-la tantas horas.</p>
+<p>Não se nos declara mais do que podemos e, de coisas que o Senhor opera numa alma, declara-se pouco, digo, de coisas sobrenaturais.</p>
+<p>Dizendo-se e dando-se a entender de muitas maneiras, ser-nos-á grande consolação considerar este artifício celestial interior, tão pouco entendido dos mortais embora passem muitos por ele.</p>
+<p>E, ainda que em outras coisas que escrevi, o Senhor me tenha dado algo a entender, creio que algumas não as tinha entendido como de então para cá, em especial das mais difíceis. O trabalho é que, para chegar a declará-las, como disse, será preciso dizer muitas coisas bastante conhecidas, porque não pode ser por menos para meu rude talento.</p>
+<p class="numbered" id="id_Toc150364441"><span class="section-number">08</span></p>
+<p>Pois voltemos ao nosso castelo de muitas moradas. Não devem imaginar estas moradas uma após outra, como coisa alinhada, mas coloquem os olhos no centro, que é a casa ou o palácio onde está o Rei e considere-a como um palmito, que, para se chegar ao que é de comer, tem muitas coberturas que cercam tudo quanto é saboroso.</p>
+<p>Assim, ao redor desta morada, há outras muitas e também por cima, porque as coisas da alma devem ser consideradas com amplidão, largueza e grandeza e nisto não há exagero, pois tem maior capacidade do que nós poderemos considerar e a todas as partes dela se comunica o Sol que está no palácio.</p>
+<p>Isto importa muito a qualquer alma que tenha oração, pouca ou muita: que não a tolha nem a aperte. Deixe-a andar por estas moradas em cima, em baixo e pelos lados, pois Deus lhe deu uma dignidade muito grande. Não a obrigue a ficar muito tempo num só aposento, mesmo que ele fosse o do próprio conhecimento.</p>
+<p>E quão necessário é isto, vejam se me entendem, mesmo aquelas que o Senhor tem na mesma morada em que Ele está, pois, por mais elevada que esteja a alma, não lhe cumpre outra coisa, nem poderá, ainda que queira,<span> que a humildade sempre fabri</span>que o seu mel, como a abelha na colmeia. Sem isto, tudo está perdido.</p>
+<p>Mas consideremos que a abelha não deixa de sair e voar para trazer flores. Assim é a alma com o próprio conhecimento. Creiam-me e voem algumas vezes, para considerarem a grandeza e a majestade do seu Deus.</p>
+<p>Aqui se achará a sua baixeza melhor que em si mesma e mais livre dos répteis que entram nas primeiras moradas, que são as do próprio conhecimento, ainda que, como digo, seja grande a misericórdia de Deus.</p>
+<p>Que a alma se exercite nisto, pois, tanto se peca por excesso como por falta, se costuma dizer. E creiam-me que, com a virtude de Deus, praticaremos muito melhor a virtude<span><sup><a aria-label="Nota 10" class="noteref" href="#note-10" id="ref-10">[10]</a></sup></span> do que muito presas à nossa terra.</p>
+<p class="numbered" id="id_Toc150364442"><span class="section-number">09</span></p>
+<p>Não sei se fica bem claro, porque é coisa tão importante este nos conhecermos, que gostaria que nisto nunca houvesse relaxamento, por muito elevadas que estejam nos céus, pois, enquanto estamos nesta terra, não há coisa que mais nos importe do que a humildade.</p>
+<p>E assim, volto a dizer que é muito bom e muito melhor tratar de entrar primeiro no aposento onde se trata disto que voar aos demais, porque este é o caminho e, se podemos ir pelo seguro e plano, para que havemos de querer asas para voar?</p>
+<p>Mas procurem como se beneficiar mais disto e, a meu ver, jamais acabamos de nos conhecer se não procurarmos conhecer a Deus. Olhando Sua grandeza, acudamos à nossa baixeza. Olhando Sua pureza, veremos nossa sujeira. Considerando a Sua humildade, veremos como estamos longe de ser humildes.</p>
+<p class="numbered" id="id_Toc150364443"><span class="section-number">10</span></p>
+<p>Há dois benefícios nisto. O primeiro é que está claro que uma coisa branca parece muito mais branca junto a uma negra e, ao contrário, a negra junto a uma branca. O segundo é porque o nosso intelecto e nossa vontade se tornam mais nobres e mais dispostos para todo o bem, quando, às voltas com eles mesmos, tratam com Deus. E se nunca saímos do nosso lodo de misérias, isto é uma coisa muito inconveniente.</p>
+<p>Assim como dizíamos, dos que estão em pecado mortal, sobre o quão negras e de mau odor são seus cursos de água, da mesma forma aqui __ ainda que não sejam como aqueles, Deus nos livre, já que isto é só comparação __ metidos sempre na miséria da nossa terra, nunca o curso sairá do lodo de temores, de pusilanimidade e covardia; de olhar se me olham ou se não me olham; se indo por este caminho, me sucederá o mal; se ousarei começar aquela obra ou se será soberba; se é bom que uma pessoa tão miserável trate de coisa tão elevada como a oração; se me hão de<span> ter por melhor não indo pelo c</span>aminho de todas as pessoas; que não são bons os extremos, mesmo na virtude; que, como sou tão pecador, isto será cair de mais alto; não irei talvez por diante e provocarei dano aos bons; alguém como eu não precisa de singularidades.</p>
+<p class="numbered" id="id_Toc150364444"><span class="section-number">11</span></p>
+<p>Oh, valha-me Deus, filhas! Quantas almas deve o demônio ter feito perder muito por este meio!</p>
+<p>Tudo isto lhes parece humildade e outras muitas coisas que pudera dizer vem de nunca acabarmos de nos entender. Isto distorce o próprio conhecimento e, se nunca saímos de nós mesmos, não me espanto, que isto e muito mais se possa temer.</p>
+<p>Por isto digo, filhas, que ponhamos os olhos em Cristo, nosso Bem e ali aprenderemos a verdadeira humildade e em seus santos e enobrecer-se-á o intelecto __ como disse __ e não ficará o próprio conhecimento rasteiro e covarde, pois embora esta seja a primeira morada, é muito rica e de valor muito elevado<span> e, se se escapa d</span>os répteis que nela há, não se ficará sem passar adiante.</p>
+<p>Terríveis são os ardis e manhas do demônio para que as almas não conheçam a si mesmas nem entendam os caminhos de Cristo.</p>
+<p class="numbered" id="id_Toc150364445"><span class="section-number">12</span></p>
+<p>Destas primeiras moradas posso eu dar sinais muito certos, por experiência. Por isso digo que não pensem em poucos aposentos, mas em um milhão deles, porque, de muitas maneiras entram aqui almas, umas e outras com boa intenção.</p>
+<p>Mas, como o demônio sempre a tem tão má, deve ter, em cada uma, muitas legiões de demônios a combater para que não passem de umas a outras. Como a pobre alma não o entende, por mil maneiras nos engana, o que já não pode fazer tanto às que estão mais perto de onde está o Rei.</p>
+<p>Aqui, porém, como ainda estão embebidas pelo mundo e engolfadas em seus contentamentos e desvanecidas com suas honras e pretensões, não têm força os vassalos da alma, que são os sentidos e as forças naturais que Deus lhe deu e facilmente estas almas são derrotadas, embora tenham o propósito de não ofender a Deus e façam boas obras.</p>
+<p>As que se virem neste estado precisam recorrer amiúde, como puderem, à Sua Majestade, tomar a Sua bendita Mãe por intercessora e a Seus santos, para que pelejem por elas, pois os seus criados pouca força têm para se defenderem. E, na verdade, em todos os estados é necessário que ela nos venha de Deus.</p>
+<p>Que sua Majestade no-la dê por Sua misericórdia, amém.</p>
+<p class="numbered" id="id_Toc150364446"><span class="section-number">13</span></p>
+<p>Que miserável é a vida em que vivemos! Porque em outra parte falei muito do dano que nos causa, filhas, não entender bem isto da humildade e do próprio conhecimento, nada mais lhes falo aqui, ainda que seja o que mais importa e praza a Deus tenha dito alguma coisa que lhes beneficie.</p>
+<p class="numbered" id="id_Toc150364447"><span class="section-number">14</span></p>
+<p>Vocês hão de notar que nestas primeiras moradas ainda não chega quase nada da luz que sai do palácio onde está o Rei, porque, embora não estejam obscurecidas e negras como quando a alma está em pecado, estão de alguma maneira obscurecidas para poderem ver quem está nelas e não por culpa do aposento __ não sei como me explicar __, mas, porque entraram com a alma tantas coi<span>sas más de cobras e víboras e coisas peçonhentas que não a de</span>ixam reparar na luz.</p>
+<p>É como se alguém entrasse em um lugar aonde entra muito sol e levasse tanta terra nos olhos que quase não os pudesse abrir. O aposento está claro, mas ela não o desfruta pelo impedimento destas feras e estes animais que lhe fazem fechar os olhos para não ver senão a elas.</p>
+<p>Assim me parece deve ser uma alma que, embora não esteja em mau estado, está tão metida em coisas do mundo e tão embebida pelos seus bens ou honra ou negócios, como disse, que, ainda que de fato e verdade queira ver e desfrutar da Sua formosura, não a deixam e nem parece que possa se desembaraçar de tantos impedimentos.</p>
+<p>E convém muito, para entrar nas segundas moradas, que procure dar de mão às coisas e negócios não necessários, cada um conforme ao seu estado. É coisa que lhe importa tanto para chegar à morada principal que, se não começa a fazer isto, o tenho por impossível e até mesmo o estar sem muito perigo naquela em que está, embora já tenha entrado no castelo, porque, entre coisas tão peçonhentas, uma vez ou outra é impossível que deixem de lhe morder.</p>
+<p class="numbered" id="id_Toc150364448"><span class="section-number">15</span></p>
+<p>Pois, como seria, filhas, se às que já estão livres destes tropeços, como nós e já entramos muito mais fundo de outras moradas secretas do castelo, se por nossa culpa tornássemos a sair para estas barafundas com nossos pecados?</p>
+<p>Deve haver muitas pessoas a quem Deus faz misericórdias e por culpa delas se lançam nesta miséria.</p>
+<p>Aqui estamos livres quanto ao exterior, mas, no interior, praza ao Senhor que o estejamos e que Ele nos livre.</p>
+<p>Tomem cuidado, filhas minhas, com os cuidados alheios. Observem que em poucas moradas deste castelo os demônios deixam de combater.</p>
+<p>É verdade que em algumas os guardas têm força para lutar, que são as forças, como creio ter dito. Mas é muito necessário não nos descuidarmos para entender seus ardis e não nos engane o demônio transfigurado <i>em anjo de luz</i><span><sup><a aria-label="Nota 11" class="noteref" href="#note-11" id="ref-11">[11]</a></sup></span>, pois há uma multidão de coisas com que ele pode nos prejudicar pouco a pouco e, até que o faça, não o entendemos.</p>
+<p class="numbered" id="id_Toc150364449"><span class="section-number">16</span></p>
+<p>Já lhes disse de outra vez que ele é como uma lima cega e que é preciso entendê-lo nos princípios. Quero dizer alguma coisa para entendam melhor.</p>
+<p>Dá ele a uma irmã vários ímpetos de penitência e a esta lhe parece que não tem descanso senão quando se está atormentando. Este princípio é bom, mas, se a prioresa mandou que não façam penitências sem licença e o demônio lhe faz parecer que coisa tão boa bem se pode atrever e às escondidas se dá a tal vida que vem a perder a saúde e não poder fazer o que manda a sua Regra, já veem em que vai parar tal bem.</p>
+<p>Dá a outra um zelo de perfeição muito grande. Isto é muito bom, mas poderá vir daqui que qualquer faltazinha das irmãs lhe pareça uma grande queda e assim vir-lhe o cuidado de ver se as fazem e de recorrer à prioresa e até, às vezes, poderá ser ela a não ver as suas próprias faltas pelo grande zelo que tem da Religião. Como as outras não veem o interior e veem o cuidado exterior, poderia ser que não gostassem muito disto.</p>
+<p class="numbered" id="id_Toc150364450"><span class="section-number">17</span></p>
+<p>O que o demônio pretende aqui não é pouco: é esfriar a caridade e o amor de umas para com as outras, o que seria um grande dano.</p>
+<p>Entendamos, minhas filhas, que a perfeição verdadeira é o amor a Deus e ao próximo e, com quanto mais perfeição guardarmos estes dois Mandamentos, seremos mais perfeitas.</p>
+<p>Toda a nossa Regra e Constituições não servem para outra coisa, senão de meios para guardar isto com mais perfeição. Deixemo-nos de zelos indiscretos que podem nos fazer muito mal. Cada uma olhe para si mesma.</p>
+<p>Como em outra parte lhes falei largamente sobre isto, não me alongarei.</p>
+<p class="numbered" id="id_Toc150364451"><span class="section-number">18</span></p>
+<p>Importa tanto este amor de umas para com as outras que eu nunca gostaria que vocês se esquecessem dele, porque __ de andar olhando nas outras umas ninharias que às vezes não será imperfeição e, como sabemos pouco, talvez o lancemos à pior parte __ pode a alma perder a paz e ainda inquietar a das outras. Vejam como custaria caro a perfeição!</p>
+<p>Também poderia o demônio trazer esta tentação para com a prioresa<span><sup><a aria-label="Nota 12" class="noteref" href="#note-12" id="ref-12">[12]</a></sup></span> e ela seria mais perigosa ainda. Para isto é preciso muita discrição, porque, se forem coisas que vão contra a Regra e a Constituição, é preciso que nem sempre se lancem à boa parte, mas sim avisá-la e, se não se emendar, ao prelado<span><sup><a aria-label="Nota 13" class="noteref" href="#note-13" id="ref-13">[13]</a></sup></span>. Isto é caridade.</p>
+<p>E também para com as irmãs, se fosse alguma coisa grave. Deixar passar tudo com medo de que seja tentação, seria a mesma tentação.</p>
+<p>Mas é preciso ponderar muito, para que não nos engane o demônio e não o tratar umas com as outras, pois disto pode o demônio tirar grande proveito e começar o costume da murmuração, mas apenas tratá-lo com quem há de beneficiar, como já disse.</p>
+<p>Aqui, glória a Deus, não há tanto motivo para isto, porque se guarda um contínuo silêncio. Mas é bom que estejamos de sobreaviso.</p>
+<p>_______</p>
+<section aria-labelledby="notes-heading" class="notes"><h2 id="notes-heading">Notas</h2><aside class="footnote" id="note-8"><p class="note-label"><a aria-label="Voltar à chamada da nota 8" href="#ref-8">[8]</a></p><p> Salmo 126: 1.</p></aside><aside class="footnote" id="note-9"><p class="note-label"><a aria-label="Voltar à chamada da nota 9" href="#ref-9">[9]</a></p><p> A constituição das Carmelitas,escrita pela santa. A regra prescreve “meditar dia e noite nas palavras de Deus”.</p></aside><aside class="footnote" id="note-10"><p class="note-label"><a aria-label="Voltar à chamada da nota 10" href="#ref-10">[10]</a></p><p> Cf. Salmo 59: 14 e Salmo 107: 14. Com o Deus faremos proezas (In Deo faciemus virtutem).</p></aside><aside class="footnote" id="note-11"><p class="note-label"><a aria-label="Voltar à chamada da nota 11" href="#ref-11">[11]</a></p><p> 2 Coríntios 11: 14.</p></aside><aside class="footnote" id="note-12"><p class="note-label"><a aria-label="Voltar à chamada da nota 12" href="#ref-12">[12]</a></p><p> Superiora da comunidade em cada Carmelo.</p></aside><aside class="footnote" id="note-13"><p class="note-label"><a aria-label="Voltar à chamada da nota 13" href="#ref-13">[13]</a></p><p> Superior provincial da Ordem dos Carmelitas.</p></aside></section>
+</section>

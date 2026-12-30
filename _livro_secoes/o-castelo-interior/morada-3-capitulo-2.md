@@ -1,0 +1,88 @@
+---
+title: "Terceiras Moradas · Capítulo II | O Castelo Interior"
+description: "Leia Terceiras Moradas · Capítulo II de O Castelo Interior, de Santa Teresa d’Ávila. Prossegue no mesmo e trata das securas na oração e do que poderia…"
+book_slug: "o-castelo-interior"
+book_title: "O Castelo Interior"
+book_author: "Santa Teresa d’Ávila"
+heading: "Terceiras Moradas · Capítulo II"
+subtitle: "Prossegue no mesmo e trata das securas na oração e do que poderia suceder, a seu parecer e como é necessário provar-nos e que o Senhor prova os que estão nestas moradas."
+section_type: "chapter"
+section_group: "chapters"
+order: 13
+chapter_number: 5
+book_number: 3
+book_label: "Terceiras Moradas"
+local_chapter_number: 2
+nav_label: "Terceiras Moradas · Capítulo II"
+previous_slug: "morada-3-capitulo-1"
+previous_label: "Terceiras Moradas · Capítulo I"
+next_slug: "morada-4-capitulo-1"
+next_label: "Quartas Moradas · Capítulo I"
+reading_position: 13
+reading_total: 39
+image: "https://img.oratioapp.com.br/livros/capas/teresa-d-avila/o-castelo-interior.png"
+image_alt: "Capa de O Castelo Interior, de Santa Teresa d’Ávila"
+search_type: "Biblioteca · Capítulo"
+---
+<section class="chapter">
+<span id="id_Toc150364478"/>
+<span id="id_Toc150364479"/>
+<p class="numbered" id="id_Toc150364480"><span class="section-number">01</span></p>
+<p>Eu tenho conhecido algumas almas e creio que posso dizer bastante sobre as que chegaram a este estado e vivido muitos anos nesta retidão e concerto, na alma e no corpo, ao que se pode entender.</p>
+<p>E depois disto, quando já parecia que haviam de estar senhores do mundo, ao menos bem desenganados dele, prova-os Sua Majestade em coisas não muito grandes e<span> andam com tanta inquietação e aperto de co</span>ração, que a mim me trazem tonta e até muito temerosa, p<span>ois, </span>lhes dar conselhos não é remédio, porque, como há tantos<span> que tratam de virtudes, </span>lhes parece que podem ensinar a ou<span>tros e que lhes sobra razão </span>ao sentirem aquelas coisas.</p>
+<p class="numbered" id="id_Toc150364481"><span class="section-number">02</span></p>
+<p>Enfim, eu não achei remédio nem acho para consolar tais pessoas, a não ser demonstrar um grande sentimento pela dor delas __ e, na verdade, sente-se pena ao vê-las sujeitas a tanta miséria __ e não contradizer suas razões, porque todas as concertam em seu<span> </span>pensamento, que é por Deus que as sentem e assim não conseguem entender que é imperfeição. E isto é outro engano para gente tão aplicada.</p>
+<p>Que o sintam, não é de se espantar, embora, em minha opinião, havia de passar depressa o sentimento de coisas<span> </span>semelhantes, porque muitas vezes Deus quer que Seus escolhidos sintam essa miséria e afasta um pouco o Seu favor e não é preciso mais para que, de verdade, nos conheçamos bem depressa.</p>
+<p>E logo se entende esta maneira de prová-los: é para que eles compreendam a sua falta muito claramente e, às vezes, dá-lhes mais pena ver que, sem estar na sua mão, sentem as coisas da terra e não muito pesadas, do que daquilo mesmo de que têm pena. Isto eu considero como uma grande misericórdia de Deus e ainda que seja uma falta, é muito benéfica para a humildade.</p>
+<p class="numbered" id="id_Toc150364482"><span class="section-number">03</span></p>
+<p>Nas pessoas que falo, não é assim, senão que canonizam, como disse, em seus pensamentos, estas coisas e assim quereriam que os outros as canonizassem.</p>
+<p>Quero dizer algumas delas, para que nos entendamos e provemos a nós mesmas<span>, antes que nos prove o Senhor</span>, pois seria uma coisa bem grande estarmos aper<span>cebidas e termo</span>s nos entendido primeiro.</p>
+<p class="numbered" id="id_Toc150364483"><span class="section-number">04</span></p>
+<p>A uma pessoa rica, sem filhos nem para quem ela queira uma propriedade, vem-lhe uma perda de riqueza. Mas não é de maneira que, do que lhe fica, lhe possa faltar o necessário para si e para sua casa e ainda de sobra.</p>
+<p>Se esta andasse com tanto desassossego e inquietação como se não lhe ficasse um pão para comer, como há de pedir-lhe Nosso Senhor que deixe tudo por Ele?</p>
+<p>Aqui começa a dizer que o sente, porque o quer para os pobres. Por mim, creio que Deus quer mais que eu me conforme com o que Sua Majestade faz e, embora procure fazê-la, aquiete a minha alma e não esta caridade. E já que não o faz, por não a ter elevado o Senhor a tanto, que seja, mas entenda que lhe falta esta liberdade de espírito e com isto se disporá para que o Senhor lha dê, porque lha pedirá.</p>
+<p>Tem uma pessoa bem do que comer e até de sobra. Oferece-se-lhe o poder de adquirir mais fortuna. Tomá-la, se lha derem, que seja, mas procurá-la e depois de tê-la, procurar mais e mais, tenha uma tão boa intenção que quiser (e deve ter porque, como disse, estas pessoas são de oração e virtuosas), não haja medo que subam às moradas mais perto do Rei.</p>
+<p class="numbered" id="id_Toc150364484"><span class="section-number">05</span></p>
+<p>Deste modo acontece quando se lhes oferece alguma coisa, pela qual os desprezem ou lhes tirem um pouco da honra, pois, embora lhes conceda Deus misericórdia de que muitas vezes sofram bem (porque é<span> </span><span>muito amigo de favorecer a virtude em público, para que não padeça a mesma virtude em que são tidos e mesmo será porque O têm servido, pois é muito bom este nosso Bem), lá lhes fica uma tal inquietação que não se podem valer, nem acaba de se acabar tão depressa.</span></p>
+<p>Valha-me Deus! Não são estes os que há tanto tempo consideram como padeceu o Senhor e quão bom é padecer e até o desejam? Quereriam a todos tão concertados como eles trazem suas vidas e praza a Deus que não pensem que a pena que têm é pela culpa alheia e a façam meritória em seu pensamento.</p>
+<p class="numbered" id="id_Toc150364485"><span class="section-number">06</span></p>
+<p>Parecer-lhes-á, irmãs, que falo fora de propósito e não com vocês<span>, pois estas</span> coisas não existem aqui, porque nem temos propriedades e não as queremos, nem as procuramos, nem tam<span>pouco alguém nos injuria. </span></p>
+<p>Por isto, as comparações não aludem ao que se passa, mas se tiram delas outras muitas coisas que podem acontecer, as quais não seria bom assinalar, nem há para quê.</p>
+<p>Por estas entenderão se estão bem desprendidas do que deixaram, porque são oferecidas coisinhas, ainda que não bem deste tipo em que se poderão muito bem provar e conhecer se estão senhoras das suas paixões.</p>
+<p>E creiam-me que não está o negócio em ter hábito de religião ou não, senão em procurar exercitar as virtudes e render a nossa vontade à de Deus em tudo e que o concerto da nossa vida seja o que Sua Majestade dela ordenar e não queiramos que se faça a nossa vontade, mas sim a Dele<span><sup><a aria-label="Nota 31" class="noteref" href="#note-31" id="ref-31">[31]</a></sup></span>.</p>
+<p>Se não tivermos chegado até aqui, tenhamos, como disse, humildade, que é o unguento para as nossas feridas, porque, se a temos deveras, ainda que tarde, algum dia virá o cirurgião, que é Deus, para nos curar.</p>
+<p class="numbered" id="id_Toc150364486"><span class="section-number">07</span></p>
+<p>As penitências que fazem estas almas são tão ajustadas como a sua vida. Querem-na muito para servir a Nosso Senhor com ela e tudo isto não é mau. Assim, tenham grande discrição em fazer penitências, para não causar dano à saúde.</p>
+<p>Não tenham medo que se matem, porque a sua razão está muito em si. O amor ainda não está em condições para pôr de parte a razão.</p>
+<p>Mas queria eu que a tivéssemos para não nos contentarmos com esta maneira de servir a Deus, sempre passo a passo, que nunca acabamos de percorrer este caminho. E, como, em nosso parecer, sempre andamos e nos cansamos, porque creiam que é um caminho custoso, já será bem bom se não nos perdermos.</p>
+<p>Mas, lhes parece, filhas, que, se indo duma terra a outra pudéssemos chegar em<span> oito dias, seria bom andar um ano por ventos, neves, chuvas e maus caminhos? Não valeria mais </span>fazer este percurso de uma vez? Porque tudo isto existe e perigos de serpentes.</p>
+<p>Oh, que bons sinais poderia eu dar disto! E praza a Deus que tenha passado daqui. Mas, muitas vezes me parece que não.</p>
+<p class="numbered" id="id_Toc150364487"><span class="section-number">08</span></p>
+<p>Como vamos com tanto senso, tudo nos ofende, porque tudo tememos e assim, não ousamos seguir em frente, como se pudéssemos chegar a estas moradas e outros estivessem no caminho. Pois, como isto não é possível, nos esforcemos, irmãs minhas, por amor ao Senhor. Deixemos nossa razão e nossos temores em Suas mãos. Esqueçamos esta fraqueza natural que muito pode nos ocupar.</p>
+<p>O cuidado destes corpos tenham-no os prelados e eles que se entendam. Nós tenhamos só o de caminhar depressa para ver este Senhor, pois, embora o dom que possam ter seja pouca ou nenhuma, o cuidado da saúde poderia nos enganar, quanto mais que não se terá mais por isto, eu o sei. E também sei que não está o negócio no que toca ao corpo, que isto é o de menos, pois o caminhar que digo é com uma grande humildade, porque, se bem o entenderam, creio estar aqui o mal das que não vão adiante e nos pareça que temos andado poucos passos e assim o julguemos e os que andam nossas irmãs nos pareçam muito ligeiros e não só desejemos, mas procuremos que nos tenham pela pior<span> de todas. </span></p>
+<p class="numbered" id="id_Toc150364488"><span class="section-number">09</span></p>
+<p>E, com isto, este estado é excelentíssimo e, se assim não é, toda a nossa vida estaremos nele e com mil penas e misérias, porque, como não deixamos a nós mesmas, é muito trabalhoso e pesado, porque vamos muito carregados com esta terra da nossa miséria, que não levam os que sobem aos aposentos que faltam.</p>
+<p>Nestes, não deixa o Senhor de pagar como justo e ainda como misericordioso, pois dá sempre muito mais do que merecemos, dando-nos contentamentos muito maiores que os que podemos ter nos regalos e distrações desta vida.</p>
+<p>Mas não penso que dê muitos prazeres, a não ser uma ou outra vez, para nos convidar para vermos o que se passa nos demais aposentos, para que nos disponhamos a entrar neles.</p>
+<p class="numbered" id="id_Toc150364489"><span class="section-number">10</span></p>
+<p>Parecer-lhes-á que contentamentos e prazeres são tudo a mesma coisa. Então, porque eu faço esta diferença nos termos?</p>
+<p>A mim parece-me que há uma diferença e muito grande, se bem que eu possa estar enganada. Direi o que nisto entender nas quartas moradas que vêm depois destas, porque, como se há de declarar algo dos prazeres que ali o Senhor concede, fica melhor e ainda que pareça sem proveito, poderá ser de algum, para que, entendendo o que é cada coisa, possam se esforçar para seguir o melhor e isto é de muito consolo para as almas que Deus leva até ali e confusão para quem lhe parece já ter tudo e, se são humildes, se empenharão em dar graças.</p>
+<p>Se há alguma falta disto, dar-lhes-á um desgosto interior fora de propósito, pois a perfeição nos prazeres não está no prêmio, senão em quem mais ama e em quem melhor opera com justiça e verdade.</p>
+<p class="numbered" id="id_Toc150364490"><span class="section-number">11</span></p>
+<p>Talvez se questionem para que serve tratar destas dádivas interiores, mostrar como são e se isto é verdade, como é?</p>
+<p>Eu não o sei. Pergunte-se a quem mo mandou escrever que eu não estou obrigada a discutir com os superiores, mas a obedecer e nem seria bom fazê-lo.</p>
+<p>O que lhes posso dizer com verdade é que, quando eu não as tinha, nem ainda sabia por experiência, nem pensava saber em minha vida (e com razão, porque grande contentamento fôra para mim saber ou por conjecturas entender que agradava a Deus em algum modo), quando lia nos livros sobre estes dons e consolos que o Senhor propicia às almas que O servem, isso me dava grandíssimo prazer e era motivo para minha alma dar grandes louvores a Deus. Pois, se a minha, sendo tão ruim, fazia isto, as que são boas e humildes O louvarão muito mais e por uma só que O louve uma vez está muito bem que se diga, em minha opinião e que entendamos o contentamento e deleites que perdemos por nossa culpa. Quanto mais que, se são de Deus, vêm carregados de amor e fortaleza, com que se pode caminhar mais sem trabalho e ir crescendo nas obras e virtudes.</p>
+<p>Não pensem que importa pouco que isto não falhe da nossa parte, pois, quando não é nossa a falta, justo é o Senhor<span><sup><a aria-label="Nota 32" class="noteref" href="#note-32" id="ref-32">[32]</a></sup></span> e Sua Majestade nos dará, por outros caminhos, o que nos tira por este, pelo que Sua Majestade sabe, pois são bem ocultos Seus segredos<span><sup><a aria-label="Nota 33" class="noteref" href="#note-33" id="ref-33">[33]</a></sup></span> e, pelo menos, será isto o que mais nos convém, sem dúvida nenhuma.</p>
+<p class="numbered" id="id_Toc150364491"><span class="section-number">12</span></p>
+<p>O que me parece seria muito benéfico àquelas que, pela bondade do Senhor, estão neste estado (que, como disse, não lhes faz pouca misericórdia, porque estão muito perto de ir mais longe), é se exercitarem muito na prontidão da obediência.</p>
+<p>E mesmo que não sejam religiosos, seria grande coisa, como o fazem muitas pessoas, ter a quem recorrer para não fazer em nada a sua vontade, que é o que habitualmente nos causa dano e não buscar alguém do seu temperamento, como dizem, que vá sempre com tanto cuidado em tudo, mas sim, procurar quem esteja bem desenganado das coisas do mundo, pois, regra geral, é benéfico tratar com quem já conhece o mundo para nos conhecermos e, porque algumas coisas que nos parecem impossíveis, vendo-se em outros tão possíveis e a suavidade com que as levam, anima muito e parece que, com seu voo, nos atrevemos a voar, como fazem os filhotes das aves quando são ensinados. Ainda que não deem grande voo, pouco a pouco imitam os seus pais<span><sup><a aria-label="Nota 34" class="noteref" href="#note-34" id="ref-34">[34]</a></sup></span>. Regra geral, eu sei que é benéfico.</p>
+<p>Por mais determinadas que estejam em não ofender o Senhor, tais pessoas procederão com acerto, não se metendo em situações que possam ofendê-lo, porque, como estão perto das primeiras moradas, com facilidade poderão voltar a elas, porque a sua fortaleza não está fundada em terra firme, como os que estão já exercitados em padecer. Estes conhecem as tempestades do mundo e quão pouco têm a temer ou a desejar seus contentamentos e seria possível, com uma grande perseguição, voltarem de novo a eles.</p>
+<p>O demônio bem sabe tramar para lhes fazer mal e poderia acontecer de, indo com bom zelo, querendo<span> </span>impedir pecados alheios, não pudessem resistir ao que a isto sobreviesse.</p>
+<p class="numbered" id="id_Toc150364492"><span class="section-number">13</span></p>
+<p>Olhemos as nossas faltas e deixemos as alheias, pois é muito próprio de pessoas tão concertadas se espantarem com tudo e, porventura, com quem nos espantamos, bem poderíamos aprender o principal.</p>
+<p>Na compostura exterior e na maneira de tratar, levamos-lhe vantagem e não é isto o que tem mais importância, embora seja bom e nem há para quê querer logo que todos sigam pelo nosso caminho, nem se pôr a ensinar o que é do espírito a quem, porventura, não sabe o que seja isto, pois com estes desejos que Deus nos dá, irmãs, pelo bem das almas, podemos cometer muitos erros.</p>
+<p>E assim é melhor nos atermos ao que diz a nossa Regra: “Em silêncio e esperança, procurar viver sempre”, que o Senhor cuidará de nossas almas<span><sup><a aria-label="Nota 35" class="noteref" href="#note-35" id="ref-35">[35]</a></sup></span>.</p>
+<p>Desde que não nos descuidemos de suplicar à Sua Majestade, faremos grande proveito com Seu favor. Seja para sempre bendito.</p>
+<p>_______</p>
+<section aria-labelledby="notes-heading" class="notes"><h2 id="notes-heading">Notas</h2><aside class="footnote" id="note-31"><p class="note-label"><a aria-label="Voltar à chamada da nota 31" href="#ref-31">[31]</a></p><p> Cf. Mateus 6: 10 (<span id="id_OLE_LINK7169">Seja feita a vossa vontade, assim na terra como no</span><span> </span>céu) e Lucas 22: 42 (Não se faça a minha vontade, mas sim a <span> </span>tua).</p></aside><aside class="footnote" id="note-32"><p class="note-label"><a aria-label="Voltar à chamada da nota 32" href="#ref-32">[32]</a></p><p> Cf. Salmo 118: 137.<span id="id_OLE_LINK7225"> Justo sois, Senhor e retos os vossos</span><span> </span>juízos.</p></aside><aside class="footnote" id="note-33"><p class="note-label"><a aria-label="Voltar à chamada da nota 33" href="#ref-33">[33]</a></p><p> Cf. Romanos 11: 33.<span id="id_OLE_LINK5704"> Ó abismo de riqueza, de sabedoria e de ciência em Deus! Quão </span><span id="id_OLE_LINK7029">impenetráveis são os </span><span id="id_OLE_LINK6912">seus juízos</span><span> </span>e inexploráveis os seus<span> </span>caminhos!</p></aside><aside class="footnote" id="note-34"><p class="note-label"><a aria-label="Voltar à chamada da nota 34" href="#ref-34">[34]</a></p><p> Cf. Deuteronômio 32: 11.<span id="id_OLE_LINK52"> Tal qual águia vigilante sobre o ninho, adejando sobre os filhotes, ele estendeu as asas e o tomou,</span><span> </span>transportando-o sobre sua<span> </span>plumagem.</p></aside><aside class="footnote" id="note-35"><p class="note-label"><a aria-label="Voltar à chamada da nota 35" href="#ref-35">[35]</a></p><p> Cf. 1 Pedro 5: 7. Confiai-lhe todas as vossas preocupações, porque ele tem cuidado de<span> </span>vós.</p></aside></section>
+</section>
